@@ -32,6 +32,7 @@ tailwind.config = {
     <div class="flex gap-5 text-sm">
       <a href="#case-studies" class="hover:text-accent">Case Studies</a>
       <a href="#projects" class="hover:text-accent">Projects</a>
+      <a href="#ai" class="hover:text-accent">AI</a>
       <a href="#skills" class="hover:text-accent">Skills</a>
       <a href="#contact" class="hover:text-accent">Contact</a>
     </div>
@@ -179,10 +180,37 @@ tailwind.config = {
       <p class="text-sm text-slate-400 mt-2">This site is itself a Spring Boot API + static frontend: OpenAPI-documented, containerized, CI-deployed, health-monitored. View the live Swagger UI.</p>
       <p class="mono text-xs text-accent mt-3">Spring Boot · Docker · GitHub Actions · Render</p>
     </a>
-    <a href="https://github.com/patil2001" class="bg-panel border border-slate-800 rounded-lg p-5 hover:border-accent transition">
-      <h3 class="font-semibold text-white">Naukri Job Finder</h3>
-      <p class="text-sm text-slate-400 mt-2">Job-search automation: scraping, relevance filtering and application staging with human-in-the-loop approval.</p>
-      <p class="mono text-xs text-accent mt-3">Automation · Browser orchestration</p>
+    <a href="https://github.com/patil2001/job-hunt-agent-skills" class="bg-panel border border-slate-800 rounded-lg p-5 hover:border-accent transition">
+      <h3 class="font-semibold text-white">Job Hunt Agent Skills</h3>
+      <p class="text-sm text-slate-400 mt-2">17 open-source agent skills + a Python library that scrapes LinkedIn/Indeed/Glassdoor/Naukri and ranks jobs by callback likelihood. Every irreversible step waits for human approval.</p>
+      <p class="mono text-xs text-accent mt-3">Python · JobSpy · pandas · SKILL.md · pytest</p>
+    </a>
+  </div>
+</section>
+
+<!-- AI & AGENTS -->
+<section id="ai" class="max-w-5xl mx-auto px-4 pb-14">
+  <h2 class="text-2xl font-bold text-white mb-6">AI &amp; Agents</h2>
+  <div class="grid md:grid-cols-2 gap-4">
+    <a href="https://github.com/Osmantic/ODS/pulls?q=is%3Apr+author%3Apatil2001+is%3Amerged" class="bg-panel border border-slate-800 rounded-lg p-5 hover:border-accent transition">
+      <h3 class="font-semibold text-white">ODS: open-source local AI stack · 55 merged PRs</h3>
+      <p class="text-sm text-slate-400 mt-2">Contributor to Osmantic/ODS (LLM inference, chat, voice, agents, RAG on user hardware). Windows installer, uninstall/.env handling, low-end hardware testing, plus privately reported security advisories.</p>
+      <p class="mono text-xs text-accent mt-3">Bash · PowerShell · Python/FastAPI · Docker Compose · llama.cpp</p>
+    </a>
+    <a href="https://www.agensi.io" class="bg-panel border border-slate-800 rounded-lg p-5 hover:border-accent transition">
+      <h3 class="font-semibold text-white">Agent skills on the Agensi marketplace</h3>
+      <p class="text-sm text-slate-400 mt-2">Published 17 skills for Claude Code, Codex and Cursor: profile optimizers for 11 job platforms (LinkedIn, Naukri, Indeed, Wellfound, Dice…), auto-apply pipelines and recruiter outreach.</p>
+      <p class="mono text-xs text-accent mt-3">Claude Code · MCP · Browser automation · Prompt design</p>
+    </a>
+    <a href="https://github.com/patil2001/obsidian-agent-memory-skills" class="bg-panel border border-slate-800 rounded-lg p-5 hover:border-accent transition">
+      <h3 class="font-semibold text-white">Agent memory with Obsidian</h3>
+      <p class="text-sm text-slate-400 mt-2">Skill package giving coding agents persistent memory in an Obsidian vault: orient at session start, traverse project graphs, write discoveries back.</p>
+      <p class="mono text-xs text-accent mt-3">Agent skills · Knowledge graphs · Markdown</p>
+    </a>
+    <a href="https://github.com/patil2001/bird-agent" class="bg-panel border border-slate-800 rounded-lg p-5 hover:border-accent transition">
+      <h3 class="font-semibold text-white">Bird Agent</h3>
+      <p class="text-sm text-slate-400 mt-2">Bird sound recognition: identifies species and call types from audio, with a CLI and a Gradio GUI.</p>
+      <p class="mono text-xs text-accent mt-3">Python · Audio ML · Gradio</p>
     </a>
   </div>
 </section>
@@ -201,7 +229,7 @@ tailwind.config = {
     </div>
     <div class="bg-panel border border-slate-800 rounded-lg p-5">
       <p class="mono text-slate-500 text-xs mb-2">FAMILIAR — used, still deepening</p>
-      <p class="text-slate-200">Kubernetes · Snowflake · MongoDB · GraphQL · Angular · Python</p>
+      <p class="text-slate-200">Kubernetes · Snowflake · MongoDB · GraphQL · Angular · Python · FastAPI · LLM agents &amp; MCP · RAG</p>
     </div>
   </div>
 </section>
